@@ -20,7 +20,7 @@ BANNER = r"""
   \___/ \__,_|\__|_| |_|\__,_|\__\__,_| |_| |_|\___||___/ |_||_| |_|\__, | 
                                                                      |___/  
                        Automated Bug Bounty Toolkit
-                               Owner: Kavya
+                               Owner: VulnHunt Reasearch Team
 """
 
 cprint(BANNER, "cyan")
